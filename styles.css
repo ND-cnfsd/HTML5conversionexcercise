@@ -1,0 +1,38 @@
+body {
+    background-color: white;
+    text-align: center;
+    margin: auto;
+    font-family: "Lucida Console", "Courier New", monospace;
+    width: 50%;
+    padding: 3px;
+}
+header {
+    border-style: double;
+    background-color: rgb(97, 216, 127);
+}
+nav {
+    border-style: double;
+    background-color: rgb(145, 235, 168);
+    padding-top: 3px;
+    padding-bottom: 3px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+section {
+    background-color: rgb(33, 255, 126);
+    float: left;
+    width: 49%;
+    margin-bottom: 5px;
+    border-style: double;
+}
+aside {
+    float: right;
+    width: 48%;
+    border-style: double;
+    background-color: rgb(33, 255, 126);
+}
+footer {
+    border-style: double;
+    background-color: rgb(97, 216, 127);
+    clear: both;
+}
